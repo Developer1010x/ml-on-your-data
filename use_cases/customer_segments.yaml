@@ -1,0 +1,5 @@
+# Groups of wholesale customers by yearly spending. Unsupervised clustering.
+data: ../data/wholesale.csv
+task: cluster
+drop: [channel, region]
+log1p: [fresh, milk, grocery, frozen, detergents_paper, delicassen]

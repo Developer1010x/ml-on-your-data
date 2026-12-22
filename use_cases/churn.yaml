@@ -1,0 +1,7 @@
+# Which telecom customers will leave? Supervised, two unequal classes, many repeated rows.
+data: ../data/churn.csv
+target: churn
+drop: [age, age_group]  # do not decide on people by age
+categorical: [tariff_plan, status]
+threshold: f1
+calibrate: sigmoid

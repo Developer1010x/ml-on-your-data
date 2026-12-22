@@ -1,0 +1,8 @@
+# How many labels are enough, and do unlabelled messages help? Run with `mlyd compare`.
+data: ../data/sms.csv
+target: label
+positive: spam
+task: semi
+text: [message]
+label_budget: [20, 50, 100, 300]
+repeats: 10

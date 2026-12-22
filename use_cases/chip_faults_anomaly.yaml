@@ -1,0 +1,8 @@
+# Failed semiconductor tests, found without labels. The later production period is the test.
+data: ../data/secom.csv
+task: anomaly
+label_column: failed
+positive: "yes"
+time: tested_at
+drop: [tested_at]
+contamination: 0.05

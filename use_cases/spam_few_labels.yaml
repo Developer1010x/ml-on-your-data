@@ -1,0 +1,7 @@
+# 100 labelled text messages and thousands without a label. Semi-supervised.
+data: ../data/sms_few_labels.csv
+target: label
+positive: spam
+task: semi
+text: [message]
+threshold: f1

@@ -1,0 +1,5 @@
+# Squeeze 590 sensors into fewer columns. Dimensionality reduction.
+data: ../data/secom.csv
+task: reduce
+drop: [tested_at, failed]
+components: 0.9

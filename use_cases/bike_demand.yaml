@@ -1,0 +1,11 @@
+# Hourly bike rentals one day ahead. A time-ordered forecast treated as supervised learning.
+# Make the input first:
+#   uv run mlyd lags --data data/bikes.csv --time timestamp --column cnt --lags 24h 48h 168h --out data/bikes_lags.csv
+data: ../data/bikes_lags.csv
+target: cnt
+task: regression
+time: timestamp
+gap: 24
+drop: [casual, registered, temp, atemp, hum, windspeed, weathersit]
+categorical: [season, weekday]
+naive_column: cnt_lag_168h

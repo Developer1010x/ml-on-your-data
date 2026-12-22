@@ -1,0 +1,7 @@
+# Unusual states in space shuttle radiator data. Anomaly detection; labels only score the result.
+data: ../data/shuttle.csv
+task: anomaly
+label_column: fault
+positive: "yes"
+drop: [time]
+contamination: 0.05

@@ -1,0 +1,6 @@
+# Will a customer accept a bank's phone offer? Supervised against hybrid models on the same folds.
+data: ../data/bank.csv
+target: y
+positive: "yes"
+drop: [duration]  # only known after the call has ended
+hybrid: [cluster, anomaly, stack]

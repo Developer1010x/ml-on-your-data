@@ -1,0 +1,4 @@
+# Price per unit area of homes. Supervised regression; homes at one location stay together.
+data: ../data/house_prices.csv
+target: price_per_unit_area
+group: location

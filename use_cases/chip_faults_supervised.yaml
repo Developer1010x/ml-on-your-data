@@ -1,0 +1,8 @@
+# The same failures with labels, with and without an anomaly score as an extra input (hybrid).
+data: ../data/secom.csv
+target: failed
+positive: "yes"
+time: tested_at
+drop: [tested_at]
+models: [logistic, random_forest, boosting_small]
+hybrid: [anomaly]
